@@ -1,3 +1,4 @@
+![strat2json](https://gratipay.com/strat2json/image?size=large)
 # What is strat2json?
 This module converts Strat-O-Matic print file (PRT) data into JSON objects.
 # What is strat2json for?
